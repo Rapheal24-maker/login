@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+.login-content{
+    margin-bottom: 3rem;
+}
+.login-subtitle{
+    margin-bottom: 2rem;
+}
+.login{
+    margin-bottom: 2rem;
+}
+img{
+    width: 17px;
+}
+.login-email, .login-password{
+    width: 400px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid grey;
+    margin: 0;
+}
+.login-p{
+    display: none;
+    font-size: 13px;
+    margin: 0;
+}
+.login-email:hover + .login-p{
+    display: block;
+    color: red;
+    border-radius: 5px;
+}
+.login-password:hover,.login-email:hover{
+    border: 2px solid red;
+    border-radius: 5px;
+}
+button{
+    width: 400px;
+    height: 50px;
+    font-weight: 700;
+    color: white;
+    background-color: rgb(93, 23, 93);
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;      
+}
+.login-card{
+    padding: 1rem 3rem;
+    position: relative;
+}
+.text{
+    text-align: center;
+}
+p{
+    padding: 12px;
+}
+.login-form{
+    position: relative;
+    margin-top: 10px;
+}
+.login-form img {
+    width: 20px;
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    color: rgb(210, 205, 205);
+}
+        
+.login-card{
+    width: 500px;
+    height: 630px;
+    background-color: white;
+}
+.attribution{
+    color: white;
+}
